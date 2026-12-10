@@ -84,11 +84,11 @@ Ping:     samwaseee@gmail.com
  <!--START_SECTION:waka-->
 
 ```txt
-Markdown          2 hrs 41 mins         ██████▒░░░░░░░░░░░░░░░░░░   24.78 %
-Dart              2 hrs 37 mins         ██████░░░░░░░░░░░░░░░░░░░   24.26 %
-JavaScript        2 hrs 33 mins         ██████░░░░░░░░░░░░░░░░░░░   23.58 %
-YAML              45 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.04 %
-TypeScript        33 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.15 %
+Markdown          2 hrs 43 mins         ███████▓░░░░░░░░░░░░░░░░░   31.25 %
+Dart              2 hrs 12 mins         ██████▒░░░░░░░░░░░░░░░░░░   25.36 %
+JavaScript        1 hr 20 mins          ████░░░░░░░░░░░░░░░░░░░░░   15.44 %
+YAML              45 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.75 %
+TypeScript        33 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.39 %
 ```
 
 <!--END_SECTION:waka-->
