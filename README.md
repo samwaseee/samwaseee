@@ -84,11 +84,11 @@ Ping:     samwaseee@gmail.com
  <!--START_SECTION:waka-->
 
 ```txt
-Markdown          1 hr 46 mins          ██████████░░░░░░░░░░░░░░░   40.02 %
-TypeScript        1 hr 15 mins          ███████░░░░░░░░░░░░░░░░░░   28.15 %
-YAML              45 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.19 %
-JSON              26 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.08 %
-Text              7 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.66 %
+TypeScript        43 mins               ███████████████████░░░░░░   75.95 %
+Markdown          5 mins                ██▓░░░░░░░░░░░░░░░░░░░░░░   10.30 %
+YAML              4 mins                ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 %
+Java Properties   2 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 %
+Properties        0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.78 %
 ```
 
 <!--END_SECTION:waka-->
