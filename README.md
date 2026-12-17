@@ -84,11 +84,8 @@ Ping:     samwaseee@gmail.com
  <!--START_SECTION:waka-->
 
 ```txt
-TypeScript     44 mins               ███████████████████████▓░   94.10 %
-Markdown       2 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.82 %
-Shell Script   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 %
-Kotlin         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 %
-Properties     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+TypeScript   44 mins               █████████████████████████   99.43 %
+Markdown     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 %
 ```
 
 <!--END_SECTION:waka-->
