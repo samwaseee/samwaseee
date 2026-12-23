@@ -84,8 +84,7 @@ Ping:     samwaseee@gmail.com
  <!--START_SECTION:waka-->
 
 ```txt
-TypeScript   0 secs                ██████████████████▓░░░░░░   74.31 %
-Markdown     0 secs                ██████▒░░░░░░░░░░░░░░░░░░   25.69 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
